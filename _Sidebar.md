@@ -1,3 +1,0 @@
-Introduction
-
-Part 1
